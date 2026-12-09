@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-label="Novita AI">
+  <rect width="48" height="48" rx="10" fill="#ffffff"/>
+  <g transform="translate(8 8) scale(1.3333333333333333)">
+    <svg viewBox="0 0 24 24" width="24" height="24" xmlns="http://www.w3.org/2000/svg">
+      <path d="M9.167 4.17v5.665L0 19.003h9.167v-5.666l5.666 5.666H24L9.167 4.17z" fill="#23D57C" fill-rule="evenodd" clip-rule="evenodd"/>
+    </svg>
+  </g>
+</svg>

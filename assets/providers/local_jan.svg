@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-label="Jan">
+  <rect width="48" height="48" rx="10" fill="#ffffff"/>
+  <g transform="translate(8 8) scale(1.3333333333333333)">
+    <svg viewBox="0 0 24 24" width="24" height="24" xmlns="http://www.w3.org/2000/svg">
+      <path d="M12 2a8 8 0 00-8 8c0 1.47.4 2.85 1.1 4.04L3 20l4.2-1.62A7.96 7.96 0 0012 18a8 8 0 000-16zm-2.2 10.5H8.5V9.2h1.3v3.3zm2.2 0h-1.3V9.2H12v3.3zm2.2 0h-1.3V9.2h1.3v3.3z" fill="#0084FF"/>
+    </svg>
+  </g>
+</svg>
