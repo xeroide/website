@@ -38,7 +38,11 @@ body{margin:0;background:#030507}
 .fl{color:#B8C7CA;text-decoration:none}.fl:hover{color:#27F7B9}
 a{color:#27F7B9}a:hover{color:#8FFFE0}
 a:focus-visible,button:focus-visible{outline:2px solid #27F7B9;outline-offset:3px}
-@media (prefers-reduced-motion:reduce){.ring,.bob{animation:none!important}.packets{display:none}}
+@media (prefers-reduced-motion:reduce){.ring,.bob{animation:none!important}.packets,.run i{display:none}}
+.privmob{display:none}
+@keyframes run{from{left:-4px}to{left:calc(100% - 4px)}}
+.run{position:relative;flex:1;min-width:24px;height:2px}.run i{position:absolute;top:-3px;width:8px;height:8px;border-radius:50%;animation:run 1.6s linear infinite}.run i+i{animation-delay:.8s}
+@media (max-width:759px){[data-stage]:not([data-stage="hero"]){height:auto!important}[data-stage]:not([data-stage="hero"])>.stick{position:relative;height:auto;overflow:visible;padding:92px 0 56px}.privgrid,.privsteps{display:none!important}.privmob{display:block}.coststack{height:auto!important;transform:none!important;display:flex;flex-direction:column-reverse;gap:12px;margin-top:8px}.coststack>div{position:relative!important;left:auto!important;right:auto!important;top:auto!important;transform:none!important;padding:20px!important}.ext .ghost span{display:none}}
 @media (max-width:860px){.duo,.split,.plat,.bento,.foot{grid-template-columns:minmax(0,1fr)!important}.big{font-size:38px!important}.h2{font-size:28px!important}.hide-s{display:none!important}.navlinks{display:none!important}.ext{grid-template-columns:minmax(0,1fr)!important}.privgrid{grid-template-columns:110px minmax(0,1fr) 150px!important}.privgrid>div:first-child>div:first-child{width:100px!important;height:100px!important}}
 </style>
 </head>
@@ -312,7 +316,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #27F7B9;outline-offset:3p
 <p style="margin: 22px 0 0; font-size: 17px; line-height: 1.65; color: #B8C7CA">WIZARD shows an estimate before anything is sent, and the real cost under every reply. Set a daily limit and a budget per task. Cached tokens are priced at the cached rate, so the number matches your provider's bill.</p>
 <p style="margin: 16px 0 0; font-size: 15px; color: #8FA3A8">Prefer no interruptions? Turn the cards off and see one total at the end.</p>
 </div>
-<div style="position: relative; height: 460px; transform-style: preserve-3d; transform: translateZ(calc((1 - var(--e)) * -1000px)) rotateX(calc(var(--p) * 52deg)) rotateZ(calc(var(--p) * -16deg)); opacity: calc(var(--e) - var(--o))" aria-label="A paid request card separating into its three layers: the estimate, your choice, and the actual cost" role="img">
+<div class="coststack" style="position: relative; height: 460px; transform-style: preserve-3d; transform: translateZ(calc((1 - var(--e)) * -1000px)) rotateX(calc(var(--p) * 52deg)) rotateZ(calc(var(--p) * -16deg)); opacity: calc(var(--e) - var(--o))" aria-label="A paid request card separating into its three layers: the estimate, your choice, and the actual cost" role="img">
 <div style="position: absolute; left: 6%; right: 6%; top: 18%; padding: 26px; border-radius: 18px; border: 1px solid rgba(245,184,0,0.5); background: rgba(24,18,4,0.92); transform: translateZ(calc(var(--p) * -120px)); box-shadow: 0 30px 80px -20px rgba(0,0,0,0.8)">
 <p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8FA3A8">3 · AFTER THE REPLY</p>
 <p class="disp" style="margin: 12px 0 0; font-size: 24px; color: #F5B800">WIZARD · $0.093</p>
@@ -380,8 +384,25 @@ a:focus-visible,button:focus-visible{outline:2px solid #27F7B9;outline-offset:3p
 <div style="position: relative; height: 100%; max-width: 1240px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 48px); display: flex; flex-direction: column; justify-content: center; transform: translateZ(calc((1 - var(--e)) * -600px)); opacity: calc(var(--e) - var(--o))">
 <p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.18em; color: #27F7B9">05 / 05 — PRIVACY</p>
 <h2 class="disp h2" style="margin: 14px 0 0; font-size: 38px; line-height: 1.25">Your code goes straight to the AI you choose.</h2>
-<div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px">
+<div class="privsteps" style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px">
 <div style="display: flex; align-items: center; gap: 10px; padding: 8px 14px 8px 8px; border-radius: 999px; border: 1px solid rgba(39,247,185,calc(0.15 + var(--s1) * 0.6)); background: rgba(39,247,185,calc(var(--s1) * 0.1)); opacity: calc(0.4 + var(--s1) * 0.6)"><span style="width: 24px; height: 24px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: 'JetBrains Mono', monospace; font-size: 12px; background: rgba(39,247,185,calc(0.1 + var(--s1) * 0.9)); color: #030507">1</span><span style="font-size: 14px; color: #E8F1F2">How many AI editors work</span></div><div style="display: flex; align-items: center; gap: 10px; padding: 8px 14px 8px 8px; border-radius: 999px; border: 1px solid rgba(39,247,185,calc(0.15 + var(--s2) * 0.6)); background: rgba(39,247,185,calc(var(--s2) * 0.1)); opacity: calc(0.4 + var(--s2) * 0.6)"><span style="width: 24px; height: 24px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: 'JetBrains Mono', monospace; font-size: 12px; background: rgba(39,247,185,calc(0.1 + var(--s2) * 0.9)); color: #030507">2</span><span style="font-size: 14px; color: #E8F1F2">How XeroIDE works</span></div><div style="display: flex; align-items: center; gap: 10px; padding: 8px 14px 8px 8px; border-radius: 999px; border: 1px solid rgba(39,247,185,calc(0.15 + var(--a3) * 0.6)); background: rgba(39,247,185,calc(var(--a3) * 0.1)); opacity: calc(0.4 + var(--a3) * 0.6)"><span style="width: 24px; height: 24px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: 'JetBrains Mono', monospace; font-size: 12px; background: rgba(39,247,185,calc(0.1 + var(--a3) * 0.9)); color: #030507">3</span><span style="font-size: 14px; color: #E8F1F2">What actually gets sent</span></div>
+</div>
+<div class="privmob" style="margin-top: 26px">
+<div style="padding: 16px; border-radius: 16px; border: 1px solid rgba(255,138,138,0.4); background: rgba(40,12,12,0.45)">
+<p style="margin: 0 0 14px; font-size: 13px; font-weight: 600; color: #FFB4A8">Many AI editors</p>
+<div style="display: flex; align-items: center; gap: 8px"><div style="flex: none; width: 54px; height: 54px; border-radius: 50%; border: 2px solid #27F7B9; background: #030507; box-shadow: 0 0 30px -6px rgba(39,247,185,0.6); display: flex; align-items: center; justify-content: center"><svg width="24" height="23" viewBox="174 188 676 648" aria-hidden="true"><g fill="url(#xnav)"><path d="M395.8,536.4 L175.4,834.7 L339.1,836.1 L480.3,649.9 L479.0,643.3 Z"></path><path d="M576.7,310.7 L737.7,312.0 L828.8,189.3 L667.8,187.9 Z"></path><path d="M174.1,189.3 L677.0,836.1 L849.9,836.1 L595.2,499.5 L710.0,346.3 L549.0,345.0 L516.0,387.3 L360.2,187.9 Z"></path></g></svg></div><div class="run" style="background: repeating-linear-gradient(90deg, rgba(255,138,138,0.6) 0 5px, transparent 5px 10px)"><i style="background: #FF9A8A"></i><i style="background: #FF9A8A"></i></div><div style="flex: none; padding: 8px; border-radius: 10px; border: 1px solid rgba(255,138,138,0.6); background: #160b0b; text-align: center; font-size: 10px; line-height: 1.3; color: #FFD0C8"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FF9A8A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display: block; margin: 0 auto 4px"><path d="M4 4h16v6H4zM4 14h16v6H4zM8 7h.01M8 17h.01"></path></svg>Their<br>server</div><div class="run" style="background: repeating-linear-gradient(90deg, rgba(255,138,138,0.6) 0 5px, transparent 5px 10px)"><i style="background: #FF9A8A"></i><i style="background: #FF9A8A"></i></div><div style="flex: none; display: grid; grid-template-columns: repeat(2, 24px); gap: 5px"><img src="/assets/providers/openai.svg" alt="" style="width: 24px; height: 24px; border-radius: 6px; display: block"><img src="/assets/providers/anthropic.svg" alt="" style="width: 24px; height: 24px; border-radius: 6px; display: block"><img src="/assets/providers/gemini.svg" alt="" style="width: 24px; height: 24px; border-radius: 6px; display: block"><img src="/assets/providers/mistral.svg" alt="" style="width: 24px; height: 24px; border-radius: 6px; display: block"></div></div>
+<p style="margin: 12px 0 0; font-size: 13px; line-height: 1.5; color: #D9A9A1">Your code passes through the editor company's server, which sees it and charges a markup.</p>
+</div>
+<div style="margin-top: 12px; padding: 16px; border-radius: 16px; border: 1px solid rgba(39,247,185,0.45); background: rgba(39,247,185,0.06); box-shadow: 0 0 50px -20px rgba(39,247,185,0.6)">
+<p style="margin: 0 0 14px; font-size: 13px; font-weight: 600; color: #8FFFE0">XeroIDE</p>
+<div style="display: flex; align-items: center; gap: 8px"><div style="flex: none; width: 54px; height: 54px; border-radius: 50%; border: 2px solid #27F7B9; background: #030507; box-shadow: 0 0 30px -6px rgba(39,247,185,0.6); display: flex; align-items: center; justify-content: center"><svg width="24" height="23" viewBox="174 188 676 648" aria-hidden="true"><g fill="url(#xnav)"><path d="M395.8,536.4 L175.4,834.7 L339.1,836.1 L480.3,649.9 L479.0,643.3 Z"></path><path d="M576.7,310.7 L737.7,312.0 L828.8,189.3 L667.8,187.9 Z"></path><path d="M174.1,189.3 L677.0,836.1 L849.9,836.1 L595.2,499.5 L710.0,346.3 L549.0,345.0 L516.0,387.3 L360.2,187.9 Z"></path></g></svg></div><div class="run" style="background: linear-gradient(90deg, #27F7B9, #01C7DD)"><i style="background: #E8FFF9; box-shadow: 0 0 8px #27F7B9"></i><i style="background: #E8FFF9; box-shadow: 0 0 8px #27F7B9"></i></div><div style="flex: none; display: grid; grid-template-columns: repeat(2, 24px); gap: 5px"><img src="/assets/providers/openai.svg" alt="" style="width: 24px; height: 24px; border-radius: 6px; display: block"><img src="/assets/providers/anthropic.svg" alt="" style="width: 24px; height: 24px; border-radius: 6px; display: block"><img src="/assets/providers/gemini.svg" alt="" style="width: 24px; height: 24px; border-radius: 6px; display: block"><img src="/assets/providers/mistral.svg" alt="" style="width: 24px; height: 24px; border-radius: 6px; display: block"></div></div>
+<p style="margin: 12px 0 0; font-size: 13px; line-height: 1.5; color: #B8C7CA">No server in the middle. Your computer talks straight to the provider, and you pay them directly.</p>
+</div>
+<div style="margin-top: 12px; padding: 14px 16px; border-radius: 14px; border: 1px solid rgba(39,247,185,0.35); background: rgba(3,5,7,0.9); font-family: 'JetBrains Mono', monospace; font-size: 12px; line-height: 1.7">
+<p style="margin: 0 0 6px; font-family: Inter, sans-serif; font-size: 12px; color: #8FA3A8">What actually gets sent</p>
+<div style="color: #8FA3A8; text-decoration: line-through; text-decoration-color: rgba(255,138,138,0.7)">STRIPE_KEY = "sk_live_51Hx9…"</div>
+<div style="color: #27F7B9">STRIPE_KEY = [secret removed]</div>
+</div>
 </div>
 <div class="privgrid" style="position: relative; display: grid; grid-template-columns: 210px minmax(0, 1fr) 220px; align-items: center; margin-top: 78px; height: 300px">
 <div style="position: relative; z-index: 2; display: flex; flex-direction: column; align-items: center; gap: 10px">
@@ -680,11 +701,23 @@ class Component extends DCLogic {
     var vh = poster ? 900 : ih;
     if (vh !== this.vh) { this.vh = vh; root.style.setProperty('--vh', vh + 'px'); }
     var still = poster || this.reduce || this.props.cinematic === false;
+    var compact = !poster && window.innerWidth < 760;
     var heroP = 0;
     var stages = root.querySelectorAll('[data-stage]');
     for (var i = 0; i < stages.length; i++) {
       var s = stages[i];
       var p = 0, e = 1, o = 0;
+      var name = s.getAttribute('data-stage');
+      if (compact && name !== 'hero') {
+        var cr = s.getBoundingClientRect();
+        var ca = Math.min(1, Math.max(0, (vh - cr.top) / (vh * 0.55)));
+        e = still ? 1 : 1 - Math.pow(1 - ca, 3);
+        p = name === 'keys' ? 0.8 : name === 'models' ? Math.min(1, Math.max(0, (vh - cr.top) / (cr.height + vh))) : 0.85;
+        this.setVar(s, '--p', p);
+        this.setVar(s, '--e', e);
+        this.setVar(s, '--o', 0);
+        continue;
+      }
       if (!still) {
         var r = s.getBoundingClientRect();
         var span = Math.max(1, r.height - vh);
