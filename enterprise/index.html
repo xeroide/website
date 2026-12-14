@@ -94,6 +94,17 @@ pre .k{color:#5BE3F2}pre .s{color:#27F7B9}pre .n{color:#F5B800}pre .c{color:#5E6
 .step{padding:20px;border-radius:14px;background:rgba(3,5,7,.55);border:1px solid rgba(232,241,242,.08)}
 .step .mono{font-size:12px;color:#27F7B9;letter-spacing:.12em}
 .step b{display:block;margin-top:10px;font-size:16px}.step span{display:block;margin-top:6px;font-size:14px;color:#A9B9BC}
+.guardflow{display:grid;gap:12px}
+.gstep{padding:18px 20px;border-radius:16px;border:1px solid rgba(232,241,242,.12);background:rgba(8,14,16,.85)}
+.gstep .mono{display:block;font-size:11px;letter-spacing:.14em;color:#8FA3A8;margin-bottom:8px}
+.gstep b{display:block;font-size:16px}.gstep small{display:block;margin-top:4px;color:#8FA3A8;font-size:13px}
+.gstep code{font:13.5px/1.6 'JetBrains Mono',monospace;color:#E8F1F2}
+.gstep mark{background:rgba(245,184,0,.16);color:#F5B800;border-radius:4px;padding:1px 4px}
+.gstep.gate{border-color:rgba(39,247,185,.55);box-shadow:0 30px 80px -40px rgba(39,247,185,.7)}
+.gstep.off{opacity:.65}.gstep.off b{color:#F87171;text-decoration:line-through;text-decoration-color:rgba(248,113,113,.5)}
+.gstep.on{border-color:rgba(39,247,185,.45);background:rgba(39,247,185,.07)}.gstep.on b{color:#27F7B9}
+.gsplit{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.garrow{height:22px;width:2px;margin:0 auto;background:linear-gradient(180deg,rgba(39,247,185,.2),#27F7B9)}
 /* reveal */
 .rv{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
 .rv.in{opacity:1;transform:none}
@@ -102,13 +113,13 @@ footer{border-top:1px solid rgba(232,241,242,.08);background:#020304;padding:40p
 footer nav{display:flex;flex-wrap:wrap;gap:8px 22px;margin-bottom:12px}footer nav a{color:#B8C7CA;text-decoration:none}footer p{margin:6px 0}
 @media (max-width:960px){.pillars,.status{grid-template-columns:minmax(0,1fr)}.split{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.flow{grid-template-columns:minmax(0,1fr)}.arrow{width:2px;height:34px;margin:0 auto;background:linear-gradient(180deg,rgba(39,247,185,.2),#27F7B9)}.arrow::after{left:-2px;top:-30%;width:6px;height:30%;animation-name:pktv}header nav a.hide-s{display:none}}
 @keyframes pktv{to{top:110%}}
-@media (max-width:560px){.steps{grid-template-columns:minmax(0,1fr)}section{padding:72px 0}.hero{padding:84px 0 72px}}
+@media (max-width:560px){.gsplit{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr)}section{padding:72px 0}.hero{padding:84px 0 72px}}
 </style>
 </head>
 <body>
 <header>
 <a href="/" aria-label="XeroIDE home"><img src="/assets/xeroide-lockup.png" alt="XeroIDE" height="26"></a>
-<nav><a class="hide-s" href="#why">Why XeroIDE</a><a class="hide-s" href="#control">Controls</a><a class="hide-s" href="#pilot">Pilot</a><a class="btn sm" href="mailto:support@xeroide.com?subject=XeroIDE%20Enterprise%20pilot">Book a pilot</a></nav>
+<nav><a class="hide-s" href="#why">Why XeroIDE</a><a class="hide-s" href="#guard">Data Guard</a><a class="hide-s" href="#control">Controls</a><a class="hide-s" href="#pilot">Pilot</a><a class="btn sm" href="mailto:support@xeroide.com?subject=XeroIDE%20Enterprise%20pilot">Book a pilot</a></nav>
 </header>
 
 <main>
@@ -119,7 +130,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 22px;margin-bottom:12px}footer na
 <h1>Your AI contracts. Your rules. <span>One honest bill.</span></h1>
 <p class="lead">AI coding for your developers, with the models your company already pays for. IT decides what may be sent and where it goes. Finance sees what every task costs, before it is spent.</p>
 <div class="ctas"><a class="btn" href="mailto:support@xeroide.com?subject=XeroIDE%20Enterprise%20pilot">Book a pilot</a><a class="ghost" href="#why">See why companies switch</a></div>
-<div class="proof"><span><b>No server</b> in the middle</span><span><b>Any AI vendor</b> or your own models</span><span><b>macOS, Windows, Linux</b> and VS Code</span><span><b>Made in Switzerland</b></span></div>
+<div class="proof"><span><b>Xero Data Guard</b> keeps client data in-house</span><span><b>Runs on your servers</b></span><span><b>Any AI vendor</b> or your own models</span><span><b>Made in Switzerland</b></span></div>
 </div>
 </div>
 
@@ -154,6 +165,47 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 22px;margin-bottom:12px}footer na
 <tr><td>Offline and closed networks</td><td class="us">Yes, with local models</td><td>No</td><td>No</td></tr>
 </tbody>
 </table>
+</div>
+</div>
+</section>
+
+<section id="guard" style="background:radial-gradient(ellipse at 20% 0%,rgba(39,247,185,.08),transparent 60%),#030507">
+<div class="wrap">
+<div class="split">
+<div>
+<p class="eyebrow rv">XERO DATA GUARD</p>
+<h2 class="rv">Client data never leaves your bank. Automatically.</h2>
+<p class="lead rv">Before a developer's request can reach any AI provider, the Xero engine checks it for client-identifying and confidential data. When it finds any, the work runs on your own model server instead, so nothing leaves your network and the developer isn't slowed down.</p>
+<ul class="checks rv">
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#27F7B9" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Swiss and Liechtenstein IBANs, AHV/AVS numbers and card numbers, confirmed by their check digits, so ordinary numbers in code don't trigger it</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#27F7B9" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Confidentiality markings in German, French, Italian and English: Bankkundengeheimnis, secret bancaire, streng vertraulich</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#27F7B9" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Your own identifiers: client numbers, patient and study IDs, project code names</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#27F7B9" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Your choice per company or team: keep it in-house, remove the values, or stop the request</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#27F7B9" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Every event counted for your compliance team, without ever recording the data itself</li>
+</ul>
+</div>
+<div class="guardflow rv" aria-label="How Xero Data Guard handles a request containing client data">
+<div class="gstep"><span class="mono">REQUEST</span><code>Fix the transfer for <mark>CH93 0076 2011 6238 5295 7</mark></code></div>
+<div class="garrow" aria-hidden="true"></div>
+<div class="gstep gate"><span class="mono">XERO DATA GUARD</span><b>1 × Swiss IBAN found</b><small>check digits valid · value never logged</small></div>
+<div class="gsplit">
+<div class="gstep off"><span class="mono">CLOUD AI</span><b>Not sent</b></div>
+<div class="gstep on"><span class="mono">YOUR MODEL SERVER</span><b>Task runs in-house</b><small>ai.yourbank.internal</small></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="onprem">
+<div class="wrap">
+<p class="eyebrow rv">ON YOUR OWN SERVERS</p>
+<h2 class="rv">Licensed to you. Running entirely inside your network.</h2>
+<p class="lead rv">Every part of XeroIDE Enterprise can run on your infrastructure, with no connection to us. You decide which AI providers, if any, are allowed outside.</p>
+<div class="pillars">
+<div class="card rv"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#27F7B9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v6H4zM4 14h16v6H4zM8 7h.01M8 17h.01"/></svg></div><h3>XeroIDE Enterprise Server</h3><p>Admin console with single sign-on, central policy signed and pushed to every computer, team budgets, spend reports, seats and an encrypted vault for company API keys. One Docker image, air-gapped installation supported.</p></div>
+<div class="card rv"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#27F7B9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8"/></svg></div><h3>Your own AI models</h3><p>Connect your GPU servers (vLLM, Ollama and others) as the in-house target of the Xero engine. Protected work runs there; everything else can use the cloud providers you approve, under your own contracts.</p></div>
+<div class="card rv"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#27F7B9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l5 5v13H7zM14 3v5h5M10 13h6M10 17h6"/></svg></div><h3>Licence checked offline</h3><p>Your licence is signed by Focus Media and verified on your servers and computers without calling home. Seats, term and edition under a written agreement.</p></div>
 </div>
 </div>
 </section>
@@ -200,11 +252,11 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 22px;margin-bottom:12px}footer na
 <p class="lead rv">Pilot customers get every feature as it ships and help decide what comes next.</p>
 <div class="status">
 <div class="card rv"><span class="tag now">AVAILABLE NOW</span><ul>
-<li>Company policy file for macOS, Windows and Linux</li><li>Signed company licences, checked offline</li><li>Spend caps, cost per task, project and client</li><li>Never-send rules and secret scanning</li><li>Agent limits and approvals</li><li>Desktop app and VS Code extension</li></ul></div>
+<li>Xero Data Guard for client and confidential data</li><li>Enterprise Server: admin console, single sign-on, signed central policy</li><li>Team budgets and company-wide spend reports</li><li>Seats, enrolment, instant removal of access</li><li>Encrypted vault for company AI keys</li><li>Your own model servers, Azure OpenAI and Amazon Bedrock</li><li>Audit log, blocked commands, allowed models</li><li>Installers for Intune, SCCM, Jamf and Linux</li></ul></div>
 <div class="card p rv"><span class="tag soon">WITH PILOTS, EARLY 2027</span><ul>
-<li>Silent installers for Intune, SCCM and Jamf</li><li>Named Azure OpenAI and Amazon Bedrock providers</li><li>Audit log export for your SIEM</li><li>Company command deny-list</li><li>Security questionnaire, SBOM, penetration test</li><li>Licence agreement, DPA and support terms</li></ul></div>
+<li>Integration with your SIEM and identity groups</li><li>Signed Windows installers</li><li>Security questionnaire and penetration test</li><li>Licence agreement, DPA and support terms</li></ul></div>
 <div class="card n rv"><span class="tag next">LATER IN 2027</span><ul>
-<li>Single sign-on: Microsoft Entra ID, Okta, Google</li><li>Self-hosted admin server for seats and policy</li><li>Company-wide cost reports</li><li>Optional hosting in Switzerland</li><li>ISO 27001 certification</li></ul></div>
+<li>Optional hosting in Switzerland</li><li>ISO 27001 certification</li></ul></div>
 </div>
 </div>
 </section>
